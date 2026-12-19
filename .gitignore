@@ -1,0 +1,5 @@
+.venv/
+.jars/
+lake/
+__pycache__/
+spark-warehouse/

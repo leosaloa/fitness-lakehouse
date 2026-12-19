@@ -1,0 +1,4 @@
+[
+  {"workout_id":"A","workout_date":"2025-01-06","minutes":30,"updated_at":"2025-01-06T10:00:00Z"},
+  {"workout_id":"B","workout_date":"2025-01-12","minutes":20,"updated_at":"2025-01-12T10:00:00Z"}
+]
